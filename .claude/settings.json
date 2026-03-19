@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --test tests/math.test.js tests/time.test.js tests/contracts.test.js tests/entryRules.test.js tests/exitRules.test.js tests/riskManager.test.js)"
+    ]
+  }
+}

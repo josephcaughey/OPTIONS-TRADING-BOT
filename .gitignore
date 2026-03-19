@@ -1,0 +1,17 @@
+# Node
+node_modules/
+npm-debug.log
+.DS_Store
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Test output
+coverage/
+
+# Editor
+.vscode/
+.idea/

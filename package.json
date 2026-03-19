@@ -1,0 +1,17 @@
+{
+  "name": "ibkr-options-bot",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "ib": "^0.2.9"
+  },
+  "devDependencies": {
+    "mocha": "^7.2.0"
+  }
+}
